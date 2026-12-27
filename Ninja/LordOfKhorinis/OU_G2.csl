@@ -1,0 +1,26 @@
+ZenGin Archive
+ver 1
+zCArchiverGeneric
+ASCII
+saveGame 0
+date 01/01/1970 00:00:00 AM
+user Ninja
+END
+objects 4
+END
+
+[%% zCCSLib 0 0]
+	NumOfItems=int:1
+	[%% zCCSBlock 0 1]
+		blockName=string:NINJA_NONE_15_01
+		numOfBlocks=int:1
+		subBlock0=float:0
+		[%% zCCSAtomicBlock 0 2]
+			[%% oCMsgConversation:oCNpcMessage:zCEventMessage 0 3]
+				subType=enum:0
+				text=string:Dialog line shown in-game
+				name=string:NINJA_NONE_15_01.WAV
+			[]
+		[]
+	[]
+[]
