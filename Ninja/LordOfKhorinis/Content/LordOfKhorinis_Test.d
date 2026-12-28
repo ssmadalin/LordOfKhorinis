@@ -1,4 +1,4 @@
 func void Ninja_LordOfKhorinis_Init()
 {
-    Print("Lord of Khorinis: patch loaded.");
+    Log_AddEntry("Lord of Khorinis: initialization successful.");
 };
