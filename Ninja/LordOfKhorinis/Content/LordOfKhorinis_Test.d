@@ -1,4 +1,4 @@
 func void Ninja_LordOfKhorinis_Init()
 {
-    Print("Lord of Khorinis: patch loaded.");
+    PrintScreen("Lord of Khorinis: patch loaded.", -1, -1, FONT_Screen, 10);
 };
