@@ -1,1 +1,8 @@
+// Lord of Khorinis: chapter transition state
 
+const string LoK_World = "NEWWORLD\NEWWORLD.ZEN";
+
+// Temporary transition flag: set when the original ending is intercepted.
+var int LoK_ReturningFromIrdorath;
+
+const int LoK_Chapter = 7;
